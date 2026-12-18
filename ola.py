@@ -1,0 +1,6 @@
+nome = input("qual é o seu nome? ")
+idade = input("qual é sua idade? ")
+curso = input("qual curso voce faz? ")
+print("bem vindo " + nome)
+print(idade)
+print(curso)
